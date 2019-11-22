@@ -7,7 +7,7 @@ timed, i.e., the RTT sampling rate is the reciprocal of the sender's load. But s
 We solved this by taking only one condition and assigning gain as ⅓.
 
 ### 2)Peak
-In RTO-Eifel vs RTT-Eifel graph at time instant t=1.9 the RTO doubles, which is unlike the traditional RTO-Eifel algorithm. We found out that this was because of Karn’s Algorithm. Karn’s algorithm states that when there is timeout the RTO is doubled ( exponential timer backoff ). This prevents a clamped-RTO and. Since there is a timeout of RTO Karn’s algorithm is called and this is not a fault of the Eifel algorithm
+In RTO-Eifel vs RTT-Eifel graph at time instant t=2.6 the RTO doubles, which is unlike the traditional RTO-Eifel algorithm. We found out that this was because of Karn’s Algorithm. Karn’s algorithm states that when there is timeout the RTO is doubled ( exponential timer backoff ). This prevents a clamped-RTO and. Since there is a timeout of RTO Karn’s algorithm is called and this is not a fault of the Eifel algorithm
 
 ### 3)ssThresh
 The flight variable is calculated as the max( cwnd/2, ssThresh ) + 1. In ns3, the ssThresh is initially set to infinity( INT_MAX ). Therefore the above-mentioned equation cannot be used as the max (cwnd/2, ssThresh) will always be INT_MAX and INT_MAX + 1 is 0. We solved this problem by assigning flight to only one variable i.e; cwnd/2 + 1.
