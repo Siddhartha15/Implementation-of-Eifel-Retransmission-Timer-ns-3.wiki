@@ -14,4 +14,4 @@ https://github.com/Siddhartha15/Implementation-of-Eifel-Retransmission-Timer-ns-
 
 ### Case 3: Gain=1/3
 **RTT-RTO:**
-https://github.com/Siddhartha15/Implementation-of-Eifel-Retransmission-Timer-ns-3/blob/master/images/gain-1by3/rto-rtt-gain-1by3.png
+![](/assets/images/gain-1by3/rto-rtt-gain-1by3.png)
