@@ -10,7 +10,7 @@
 
 ![rto-sampling_rate1](https://github.com/Siddhartha15/Implementation-of-Eifel-Retransmission-Timer-ns-3/blob/master/assets/images/gain-1byflight/rto-rtt.png)
 
-## Case 2: Sampling Rate=2
+### Case 2: Sampling Rate=2
 
 **RTT**
 
