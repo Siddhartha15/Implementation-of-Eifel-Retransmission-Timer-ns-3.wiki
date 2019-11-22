@@ -21,5 +21,5 @@
 * Started implementation by making changes in `rtt-estimator.cc` and `tcp-socket-base.cc` files
 ### Task 4
 * Added flag for enabling Eifel-Retransmission-Timer in `tcp-variants-comparison.cc`
-* Consulted the instructor regarding the graphs generated and possible modifications done.4
+* Consulted the instructor regarding the graphs generated and possible modifications done.
 * Work in progress.
